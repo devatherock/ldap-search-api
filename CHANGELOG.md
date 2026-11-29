@@ -12,6 +12,7 @@
 - fix(deps): update dependency com.unboundid:unboundid-ldapsdk to v7.0.6
 - chore(deps): update gradle to v9.9.2
 - chore(deps): update gradle to v9.9.3
+- chore(deps): update plugin com.gradleup.shadow to v9.6.1
 
 ## [2.5.0] - 2026-09-09
 ### Changed
