@@ -12,7 +12,7 @@ services:
       MICRONAUT_CONFIG_FILES: '/config/application.yml'
 
   health:
-    image: alpine:3.24.4
+    image: alpine:3.25.0
     network_mode: "host"
     depends_on:
       - ldap-search-api
