@@ -14,6 +14,7 @@
 - chore(deps): update gradle to v9.9.3
 - chore(deps): update plugin com.gradleup.shadow to v9.6.1
 - chore(deps): update plugin io.micronaut.application to v4.6.2
+- fix(deps): update dependency com.unboundid:unboundid-ldapsdk to v7.0.7
 
 ## [2.5.0] - 2026-09-09
 ### Changed
