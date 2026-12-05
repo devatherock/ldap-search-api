@@ -15,6 +15,7 @@
 - chore(deps): update plugin com.gradleup.shadow to v9.6.1
 - chore(deps): update plugin io.micronaut.application to v4.6.2
 - fix(deps): update dependency com.unboundid:unboundid-ldapsdk to v7.0.7
+- chore(deps): update alpine docker tag to v3.25.0
 
 ## [2.5.0] - 2026-09-09
 ### Changed
