@@ -16,6 +16,7 @@
 - chore(deps): update plugin io.micronaut.application to v4.6.2
 - fix(deps): update dependency com.unboundid:unboundid-ldapsdk to v7.0.7
 - chore(deps): update alpine docker tag to v3.25.0
+- fix(deps): update dependency ch.qos.logback:logback-classic to v1.6.8
 
 ## [2.5.0] - 2026-09-09
 ### Changed
