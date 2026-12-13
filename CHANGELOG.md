@@ -21,6 +21,7 @@
 - fix(deps): update dependency org.objenesis:objenesis to v3.6
 - chore(deps): update gradle to v9.9.4
 - chore(deps): update cimg/openjdk docker tag to v25
+- chore(deps): update plugin com.diffplug.spotless to v8
 
 ## [2.5.0] - 2026-09-09
 ### Changed
