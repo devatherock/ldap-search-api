@@ -23,6 +23,7 @@
 - chore(deps): update cimg/openjdk docker tag to v25
 - chore(deps): update plugin com.diffplug.spotless to v8
 - chore(deps): update plugin org.sonarqube to v7
+- chore(deps): update plugin io.micronaut.application to v5
 
 ## [2.5.0] - 2026-09-09
 ### Changed
