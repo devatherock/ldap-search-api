@@ -25,6 +25,7 @@
 - chore(deps): update plugin org.sonarqube to v7
 - fix(deps): update dependency net.logstash.logback:logstash-logback-encoder to v9
 - chore(deps): update alpine docker tag to v3.25.1
+- fix(deps): update dependency ch.qos.logback:logback-classic to v1.6.10
 
 ## [2.5.0] - 2026-09-09
 ### Changed
