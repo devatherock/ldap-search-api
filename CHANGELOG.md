@@ -24,6 +24,7 @@
 - chore(deps): update plugin com.diffplug.spotless to v8
 - chore(deps): update plugin org.sonarqube to v7
 - fix(deps): update dependency net.logstash.logback:logstash-logback-encoder to v9
+- chore(deps): update alpine docker tag to v3.25.1
 
 ## [2.5.0] - 2026-09-09
 ### Changed
