@@ -3,20 +3,9 @@
 ## [Unreleased]
 ### Changed
 - fix(deps): update dependency org.projectlombok:lombok to v1.18.48
-- chore(deps): update alpine docker tag to v3.24.1
-- chore(deps): update gradle to v9.7.1
-- chore(deps): update alpine docker tag to v3.24.2
-- chore(deps): update gradle to v9.8.2
-- chore(deps): update alpine docker tag to v3.24.4
-- chore(deps): update cimg/openjdk docker tag to v21.0.13
-- fix(deps): update dependency com.unboundid:unboundid-ldapsdk to v7.0.6
-- chore(deps): update gradle to v9.9.2
-- chore(deps): update gradle to v9.9.3
 - chore(deps): update plugin com.gradleup.shadow to v9.6.1
 - chore(deps): update plugin io.micronaut.application to v4.6.2
 - fix(deps): update dependency com.unboundid:unboundid-ldapsdk to v7.0.7
-- chore(deps): update alpine docker tag to v3.25.0
-- fix(deps): update dependency ch.qos.logback:logback-classic to v1.6.8
 - fix(deps): update dependency net.bytebuddy:byte-buddy to v1.18.17-jdk5
 - fix(deps): update dependency org.objenesis:objenesis to v3.6
 - chore(deps): update gradle to v9.9.4
@@ -28,6 +17,7 @@
 - fix(deps): update dependency ch.qos.logback:logback-classic to v1.6.10
 - fix(deps): update dependency org.spockframework:spock-core to v2.5-groovy-6.0
 - fix(deps): update dependency org.apache.groovy:groovy-json to v6
+- Upgraded micronaut platform to `4.10.26`
 
 ## [2.5.0] - 2026-09-09
 ### Changed
